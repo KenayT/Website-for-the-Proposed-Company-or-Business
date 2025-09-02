@@ -1,0 +1,175 @@
+<!-- 
+ Name: Punsalan, Kenneth
+ Section: WD - 303
+ Inline Forwarder Landing Page
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- HEAD -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inline-Landing Page</title>
+  <link rel="stylesheet" href="indexcss.css" /> <!-- CSS Landing -->
+  <link rel="icon" type="image/png" href="images/ano/NEW LOGO.png" />
+</head>
+
+<!-- BODY -->
+<body>
+
+  <header id="header">
+
+    <a class="logo" href="#home">
+    <img src="images/ano/NEW LOGO.png" alt="InLine Logo">
+    <h1>Ken D Line</h1>
+    </a>
+
+    <!-- Place holder on top -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="featurepage.html">Feature</a>
+      <a href="service.html">Service</a>
+      <a href="signpage.html" class="signup-btn">Contact Us</a>
+    </nav>
+
+  </header>
+
+  <!-- 2nd Part -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <h2>Global Shipping. Seamless Delivery.</h2>
+      <p>InLine Forwarder offers reliable, international sea cargo solutions connecting the world with confidence and care.</p>
+      <a href="service.html" class="btn">Ship Now</a>
+    </div>
+  </section>
+
+  <!-- 3rd Part -->
+  <section class="about" id="about">
+    <h3>About InLine</h3>
+    <p>IN-LINE FORWARDER is an International and Domestic Freight Forwarding & Customs Brokerage company managed by transportation and logistics management specialists. The management and staff of ILF are professional transportation logistics and trade experts sharing a commitment to meet and exceed your transportation expectations. </p>
+  </section>
+
+  <!-- 4th Part -->
+  <section class="services" id="services">
+
+    <h3>Our Services</h3>
+    <p>In-line Forwarder is a representative logistics operator providing full range of service in the sphere of customs clearance and transportation worldwide for any type of cargo.</p>
+
+    <div class="services-cards">
+      <div class="card">
+        <img src="images/containership.jpg" alt="Container Ship">
+        <div class="card-content">
+          <h4>Container Shipping</h4>
+          <p>Safe and reliable container transport to major international ports with efficient tracking.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/shakehands.jpg" alt="Bulk Cargo">
+        <div class="card-content">
+          <h4>Bulk Cargo</h4>
+          <p>Expertly handling bulk goods with care and precision for a smooth delivery process.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/truck.webp" alt="Custom Solutions">
+        <div class="card-content">
+          <h4>Custom Solutions</h4>
+          <p>Tailored shipping strategies to meet unique requirements, ensuring flexibility and security.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 5th Part -->
+  <section class="cta" id="ship">
+    <h3>Ready to Ship?</h3>
+    <p>Contact our team today to get started with your international shipping. We’re here to ensure your cargo reaches its destination safely and on time.</p>
+    <a href="service.html" class="btn">Get Started</a>
+  </section>
+
+  <section class="footer-extra" id="contact">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>About InLine Forwarder</h4>
+        <p>Ken D Line is your trusted partner for reliable, international shipping solutions. We deliver excellence on every voyage.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <!-- Footer Placeholder part -->
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="service.html">Service</a></li>
+          <li><a href="signpage.html">Sign up</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: landingPage@gmail.com</p>
+        <p>Phone: +1 (234) 567-890</p>
+        <p>Address: 143, I love you Street</p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get our latest shipping news.</p>
+        <form>
+          <input type="email" placeholder="Your Email" required>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+    <p>&copy; 2025 InLine Forwarder. All Rights Reserved.</p>
+    <div>
+        <!-- Placeholder for soc meds -->
+      <a href="landingsam.html">Facebook</a>
+      <a href="landingsam.html">Instagram</a>
+      <a href="landingsam.html">YouTube</a>
+
+    </div>
+  </footer>
+
+  <!-- Short Java script -->
+  <script>
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Background slideshow with smooth animations
+    const bgImages = [
+      'images/bg1.jpeg',
+      'images/bg2.webp',
+      'images/bg3.webp'
+    ];
+
+
+    let current = 0;
+    const heroBg = document.querySelector('.hero-bg');
+
+    function changeBackground() {
+      heroBg.style.opacity = 0;
+      setTimeout(() => {
+        heroBg.style.backgroundImage = `url('${bgImages[current]}')`;
+        heroBg.style.opacity = 1;
+        current = (current + 1) % bgImages.length;
+      }, 500);
+    }
+
+    changeBackground();
+    setInterval(changeBackground, 4000);
+  </script>
+</body>
+</html>
